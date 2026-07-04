@@ -1,0 +1,63 @@
+/* =========================
+   FONDO
+========================= */
+body {
+    background-color: #4a4f57;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   CONTENEDOR REGISTRO
+========================= */
+.register-container {
+    width: 100%;
+    max-width: 400px;
+    margin: 120px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================
+   TÍTULO
+========================= */
+.register-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* =========================
+   INPUTS
+========================= */
+.register-container input {
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+/* =========================
+   BOTÓN
+========================= */
+.register-btn {
+    background-color: #2f343c;
+    border: 1px solid #444;
+    color: white;
+    transition: 0.2s;
+}
+
+.register-btn:hover {
+    background-color: #3a404a;
+    transform: scale(1.02);
+}
+
+/* =========================
+   MENSAJE
+========================= */
+#mensaje {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}

@@ -1,0 +1,55 @@
+/* =========================
+   BASE GENERAL
+========================= */
+body {
+    background-color: #5b5b63;
+    font-family: Arial, sans-serif;
+
+}
+
+/* =========================
+   PRODUCTOS
+========================= */
+
+.producto-img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.precio {
+    margin-top: auto;
+    font-size: 1.1rem;
+}
+
+/* =========================
+   CARRITO BASE
+========================= */
+
+.carrito-wrapper {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.table th {
+    background: #f1f1f1;
+    font-weight: 600;
+}
+
+.btn-danger {
+    font-size: 13px;
+    padding: 4px 10px;
+}
+
+body {
+    background-image: url("/imagenes/ecommerce.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}

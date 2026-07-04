@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+
+<body>
+
+<!-- ===================================================
+     MENÚ PRINCIPAL
+     Este menú permite navegar por las diferentes
+     secciones del Ecommerce.
+==================================================== -->
+
+<nav class="menu-principal" th:fragment="menu">
+
+    <!-- Contenedor Bootstrap -->
+    <div class="container">
+
+        <!-- Inicio -->
+        <a href="/" class="menu-item">
+            🏠 Inicio
+        </a>
+
+        <!-- Productos -->
+        <a href="/productos" class="menu-item">
+            💻 Productos
+        </a>
+
+        <!-- Noticias -->
+        <a href="/noticias" class="menu-item">
+            📰 Noticias
+        </a>
+
+        <!-- Novedades -->
+        <a href="/novedades" class="menu-item">
+            🔥 Novedades
+        </a>
+
+        <!-- Quiénes Somos -->
+        <a href="/nosotros" class="menu-item">
+            👥 Nosotros
+        </a>
+
+        <!-- Contacto -->
+        <a href="/contacto" class="menu-item">
+            ✉ Contacto
+        </a>
+
+    </div>
+
+</nav>
+
+</body>
+</html>

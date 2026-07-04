@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark" th:fragment="navbar">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="/">
+            FrancoShop
+        </a>
+
+        <div>
+
+            <a href="/carrito" class="btn btn-outline-light btn-sm ms-2">
+                Carrito (<span id="contador-carrito">0</span>)
+            </a>
+
+            <a href="/admin" class="btn btn-warning btn-sm ms-2">
+                Admin
+            </a>
+
+            <span
+                    id="usuario-logueado"
+                    class="text-white ms-3"
+                    style="display:none;">
+            </span>
+
+            <a href="/login"
+               id="btn-login"
+               class="btn btn-outline-light btn-sm ms-2">
+                Login
+            </a>
+
+            <button
+                    id="btn-logout"
+                    class="btn btn-danger btn-sm ms-2"
+                    style="display:none;"
+                    onclick="logout()">
+                Cerrar sesión
+            </button>
+
+        </div>
+
+    </div>
+
+</nav>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+/* ===================================================
+   MENÚ PRINCIPAL
+   Estilos de la barra de navegación secundaria
+=================================================== */
+
+/* Barra del menú */
+.menu-principal {
+
+    /* Color de fondo */
+    background-color: #343a40;
+
+    /* Espaciado interno */
+    padding: 12px 0;
+
+    /* Línea inferior */
+    border-bottom: 1px solid #495057;
+}
+
+/* Contenedor del menú */
+.menu-principal .container {
+
+    /* Distribuye los botones horizontalmente */
+    display: flex;
+
+    /* Centra los botones */
+    justify-content: center;
+
+    /* Espacio entre cada botón */
+    gap: 30px;
+
+    /* Permite bajar de línea en pantallas pequeñas */
+    flex-wrap: wrap;
+}
+
+/* Enlaces del menú */
+.menu-item {
+
+    /* Color del texto */
+    color: white;
+
+    /* Elimina el subrayado */
+    text-decoration: none;
+
+    /* Texto en negrita */
+    font-weight: 600;
+
+    /* Espaciado interno */
+    padding: 8px 15px;
+
+    /* Bordes redondeados */
+    border-radius: 8px;
+
+    /* Animación suave */
+    transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el mouse */
+.menu-item:hover {
+
+    /* Cambia el fondo */
+    background-color: #0d6efd;
+
+    /* Mantiene el texto blanco */
+    color: white;
+}
